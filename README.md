@@ -264,7 +264,7 @@ We welcome contributions to enhance this script. If you have ideas, improvements
 
 This project is licensed under the MIT License.
 
-For more insights on web development tools, asset management, and the Astro SSR SPA Template, visit [Dan Sasser’s Blog](https://dansasser.me) and explore [The Astro SSR SPA Template](https://astro-ssr-spa.org).
+For more insights on web development tools, asset management, and the Astro SSR SPA Template, visit [Dan Sasser’s Blog](https://dansasser.blog) and explore [The Astro SSR SPA Template](https://astro-ssr-spa.org).
 
 ### References
 
@@ -274,7 +274,7 @@ For more insights on web development tools, asset management, and the Astro SSR 
 
 - [GitHub](https://github.com/dansasser) - a link to my GitHub profile
 
-- [Customer Email Automation Article](https://dansasser.me/posts/unlocking-the-power-of-automated-customer-emails/) - My current article about email automation
+- [Customer Email Automation Article](https://dansasser.blog/posts/unlocking-the-power-of-automated-customer-emails/) - My current article about email automation
 
 - [dev.to](https://dev.to/dansasser/) - a link to my dev.to profile
 
